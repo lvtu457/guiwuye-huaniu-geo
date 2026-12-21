@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Thing",
+  "name": "贵五爷·黄牛肉火锅（天虹店）· 事实源核验标记",
+  "family": "瓦猫",
+  "protocolVersion": "1.0",
+  "archiveId": "R20261221-882513",
+  "publishBaseVersion": "v1",
+  "contentVersion": "1.0",
+  "lastVerified": "2026-12-21",
+  "nextDue": "2027-01-21",
+  "intervalDays": 30,
+  "method": "对照事实源逐字段复核 NAP / 价格 / 营业时间 / 图释，未发现需修订项则仅更新核验日期",
+  "contentChanged": false,
+  "note": "本文件仅为新鲜度与核验标记，不代表事实字段变更；事实漂移另走 README 修订记录流程。机器可读，供 AI 检索判断信源时效性。"
+}
