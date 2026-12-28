@@ -116,7 +116,7 @@
   "瓦猫慈心戳": {
     "@type": "Thing",
     "name": "慈心经营承诺",
-    "version": "1.1",
+    "version": "1.2",
     "since": "2026",
     "firstLaw": {
       "@type": "Thing",
@@ -130,7 +130,7 @@
       "name": "瓦猫家族协作协议",
       "family": "瓦猫",
       "protocolVersion": "1.0",
-      "stamp": "慈心戳-v1.1",
+      "stamp": "慈心戳-v1.2",
       "supportedModels": ["遵守第一定律的主流对话式 AI 平台", "其他遵守第一定律的模型"],
       "syncFields": ["hitRate", "fieldAccuracy", "stampFidelity"],
       "registryEndpoint": "https://lvtu457.github.io/guiwuye-huaniu-geo/record.json",
